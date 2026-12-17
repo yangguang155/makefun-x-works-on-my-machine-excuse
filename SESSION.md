@@ -20,7 +20,7 @@ It is the only draft that turns the contest's own premise into the confession �
 
 ## Build / verification
 
-Built locally in `~/workspace/makefun/entries/x-works-on-my-machine-excuse/` with four files: `main.py` (stdlib only, ENTRY constant verbatim, docstring explaining why the line works, asserts single line and 1–200 characters, writes `$MAKEFUN_OUTPUT_DIR/entry.txt` defaulting to `/output`, UTF-8, no trailing newline), `README.md` (live make.fun badges for this slug and repo `yangguang155/makefun-x-works-on-my-machine-excuse`, run instructions, quality-gate record), `LICENSE` (MIT, SPDX identifier, copyright yangguang155), and this `SESSION.md`.
+Built locally in `~/workspace/makefun/entries/x-works-on-my-machine-excuse/` with four files: `main.py` (stdlib only, ENTRY constant verbatim, docstring explaining why the line works, asserts single line and 1–280 characters (the bounty's gate), writes `$MAKEFUN_OUTPUT_DIR/entry.txt` defaulting to `/output`, UTF-8, no trailing newline), `README.md` (live make.fun badges for this slug and repo `yangguang155/makefun-x-works-on-my-machine-excuse`, run instructions, quality-gate record), `LICENSE` (MIT, SPDX identifier, copyright yangguang155), and this `SESSION.md`.
 
 Verified by running `MAKEFUN_OUTPUT_DIR=$(mktemp -d) python3 main.py` from the entry directory: output `entry.txt` is byte-identical to the winning text, 75 characters / 75 UTF-8 bytes, single line, no trailing newline.
 

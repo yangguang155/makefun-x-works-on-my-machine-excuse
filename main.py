@@ -16,7 +16,7 @@ ENTRY = "It works on my machine because I carefully tested the README, not the c
 
 def main() -> None:
     assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
-    assert 1 <= len(ENTRY) <= 200, f"entry must be 1-200 characters, got {len(ENTRY)}"
+    assert 1 <= len(ENTRY) <= 280, f"entry must be 1-280 characters, got {len(ENTRY)}"
 
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
